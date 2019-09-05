@@ -6,5 +6,5 @@ import java.util.List;
 /** @author Chris Turner (***REDACTED-EMAIL***) */
 public interface ProcessService {
 
-  void execute(List<String> command) throws IOException, InterruptedException;
+  String execute(List<String> command) throws IOException, InterruptedException;
 }
